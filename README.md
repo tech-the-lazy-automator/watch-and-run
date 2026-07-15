@@ -1,1 +1,25 @@
-# watch-and-run
+# Watch and Run
+
+In this repository, you will find all the commands used throughout my YouTube videos, so you don't have to type them out manually. Each folder corresponds to a specific video topic, making it easy to find the commands you're looking for and follow along. If you need detailed guides or step-by-step explanations, check out my YouTube channel.
+
+
+## Projects
+
+Here's the list of video guides included in this collection:
+
+| Service | TL;DR | Full Guide |
+|---------|-------------|-------------|
+| [**PBS with TrueNAS**](./51-pbs-with-truenas/README.md) | Back Up Your Proxmox Instance on a Single Host. |[![Watch](https://raw.githubusercontent.com/tech-the-lazy-automator/tech-the-lazy-automator/main/assets/action-buttons/watch.svg)](https://youtu.be/PHN4Y1f_sm0)
+
+---
+
+### Connect with me
+[![Youtube](https://raw.githubusercontent.com/tech-the-lazy-automator/tech-the-lazy-automator/main/assets/social-links/youtube.svg)](https://www.youtube.com/@Tech-TheLazyAutomator)
+[![Facebook](https://raw.githubusercontent.com/tech-the-lazy-automator/tech-the-lazy-automator/main/assets/social-links/facebook.svg)](https://www.facebook.com/techthelazyautomator/)
+[![Instagram](https://raw.githubusercontent.com/tech-the-lazy-automator/tech-the-lazy-automator/main/assets/social-links/instagram.svg)](https://www.instagram.com/tech.thelazyautomator/)
+[![LinkedIn](https://raw.githubusercontent.com/tech-the-lazy-automator/tech-the-lazy-automator/main/assets/social-links/linkedin.svg)](https://www.linkedin.com/in/tech-the-lazy-automator-58264732b/)
+[![Reddit](https://raw.githubusercontent.com/tech-the-lazy-automator/tech-the-lazy-automator/main/assets/social-links/reddit.svg)](https://www.reddit.com/r/TechTheLazyAutomator/)
+[![Twitter](https://raw.githubusercontent.com/tech-the-lazy-automator/tech-the-lazy-automator/main/assets/social-links/twitter.svg)](https://twitter.com/TechTheLazyAuto/)
+[![Discord](https://raw.githubusercontent.com/tech-the-lazy-automator/tech-the-lazy-automator/main/assets/social-links/discord.svg)](https://discord.gg/EHcn4knGW4)
+[![Email](https://raw.githubusercontent.com/tech-the-lazy-automator/tech-the-lazy-automator/main/assets/social-links/email.svg)](mailto:tech.lazyautomator@gmail.com)
+[![Website](https://raw.githubusercontent.com/tech-the-lazy-automator/tech-the-lazy-automator/main/assets/social-links/website.svg)](https://lzautomations.com)
