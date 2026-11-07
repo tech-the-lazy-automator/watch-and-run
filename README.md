@@ -7,10 +7,10 @@ In this repository, you will find all the commands used throughout my YouTube vi
 
 Here's the list of video guides included in this collection:
 
-| Service | TL;DR | Full Guide |
-|---------|-------------|-------------|
-| [**PBS with TrueNAS**](./51-pbs-with-truenas/README.md) | Back Up Your Proxmox Instance on a Single Host. |[![Watch](https://raw.githubusercontent.com/tech-the-lazy-automator/tech-the-lazy-automator/main/assets/action-buttons/watch.svg)](https://youtu.be/PHN4Y1f_sm0)
-
+| Video # | Service | TL;DR | Full Guide |
+|---------|---------|-------------|-------------|
+| 51 | [**PBS with TrueNAS**](./51-pbs-with-truenas/README.md) | Back Up Your Proxmox Instance on a Single Host. |[![Watch](https://raw.githubusercontent.com/tech-the-lazy-automator/tech-the-lazy-automator/main/assets/action-buttons/watch.svg)](https://youtu.be/PHN4Y1f_sm0)
+| 55 | [**Cloudinit with Agent**](./55-cloudinit-with-agent/README.md) | Pre-install agent into Your Cloudinit image. |[![Watch](https://raw.githubusercontent.com/tech-the-lazy-automator/tech-the-lazy-automator/main/assets/action-buttons/watch.svg)](https://youtu.be/7FmVhunsaJA)
 ---
 
 ### Connect with me

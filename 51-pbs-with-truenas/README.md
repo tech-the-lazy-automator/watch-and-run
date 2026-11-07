@@ -104,9 +104,5 @@ systemctl enable nvmefc-boot-connections.service
 systemctl status nvmefc-boot-connections.service
 ```
 
-
 ## Resources
 - [Proxmox Backup Server](https://www.proxmox.com/en/downloads/proxmox-backup-server)
-
-
-
