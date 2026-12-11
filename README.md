@@ -12,7 +12,7 @@ Here's the list of video guides included in this collection:
 | 51 | [**PBS with TrueNAS**](./51-pbs-with-truenas/README.md) | Back Up Your Proxmox Instance on a Single Host. |[![Watch](https://raw.githubusercontent.com/tech-the-lazy-automator/tech-the-lazy-automator/main/assets/action-buttons/watch.svg)](https://youtu.be/PHN4Y1f_sm0)
 | 55 | [**Cloudinit with Agent**](./55-cloudinit-with-agent/README.md) | Pre-install agent into Your Cloudinit image. |[![Watch](https://raw.githubusercontent.com/tech-the-lazy-automator/tech-the-lazy-automator/main/assets/action-buttons/watch.svg)](https://youtu.be/7FmVhunsaJA)
 | 56 | [**Proxmox Automount**](./56-proxmox-automount/README.md) | Mount TrueNAS Shares in Proxmox LXC containers.|[![Watch](https://raw.githubusercontent.com/tech-the-lazy-automator/tech-the-lazy-automator/main/assets/action-buttons/watch.svg)](https://youtu.be/gTDCRndsgNk)
-| 57 | [**Win11 with VirtIO**](./#57-proxmox-win11/README.md) | Install Windows 11 with VirtIO in Proxmox 9 |[![Watch](https://raw.githubusercontent.com/tech-the-lazy-automator/tech-the-lazy-automator/main/assets/action-buttons/watch.svg)](https://youtu.be/SQm4UoYFQnU)
+| 57 | [**Win11 with VirtIO**](./57-install-win11-with-virtio/README.md) | Install Windows 11 with VirtIO in Proxmox 9 |[![Watch](https://raw.githubusercontent.com/tech-the-lazy-automator/tech-the-lazy-automator/main/assets/action-buttons/watch.svg)](https://youtu.be/SQm4UoYFQnU)
 ---
 
 ### Connect with me
